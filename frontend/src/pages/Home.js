@@ -7,7 +7,6 @@ const Home = () => {
       <div className="hero-section">
         <div className="hero-content">
           <div className="hero-badge">
-            <span className="badge-icon">⚖️</span>
             <span className="badge-text">Legal AI Excellence</span>
           </div>
           <h1 className="hero-title">
@@ -17,37 +16,23 @@ const Home = () => {
             Comprehensive evaluation and ranking of Retrieval-Augmented Generation systems 
             specifically designed for legal document processing and question answering.
           </p>
-          <div className="hero-stats">
-            <div className="hero-stat">
-              <div className="stat-number">99.2%</div>
-              <div className="stat-label">Accuracy</div>
-            </div>
-            <div className="hero-stat">
-              <div className="stat-number">150ms</div>
-              <div className="stat-label">Avg Latency</div>
-            </div>
-            <div className="hero-stat">
-              <div className="stat-number">50+</div>
-              <div className="stat-label">Benchmarks</div>
-            </div>
-          </div>
           <div className="hero-actions">
             <Link to="/benchmark" className="btn btn-primary">
-              🚀 Start Benchmarking
+              Start Benchmarking
             </Link>
             <Link to="/leaderboard" className="btn btn-secondary">
-              📊 View Leaderboard
+              View Leaderboard
             </Link>
           </div>
         </div>
         <div className="hero-visual">
           <div className="legal-icons-grid">
-            <div className="legal-icon icon-1">📜</div>
-            <div className="legal-icon icon-2">⚖️</div>
-            <div className="legal-icon icon-3">🏛️</div>
-            <div className="legal-icon icon-4">📚</div>
-            <div className="legal-icon icon-5">📋</div>
-            <div className="legal-icon icon-6">🔍</div>
+            <div className="legal-icon">Legal Documents</div>
+            <div className="legal-icon">Justice</div>
+            <div className="legal-icon">Courts</div>
+            <div className="legal-icon">Legal Research</div>
+            <div className="legal-icon">Case Files</div>
+            <div className="legal-icon">Analysis</div>
           </div>
         </div>
       </div>
@@ -56,7 +41,7 @@ const Home = () => {
         <h2 className="section-title">Key Features</h2>
         <div className="grid grid-cols-3">
           <div className="feature-card card">
-            <div className="feature-icon">⚖️</div>
+            <div className="feature-icon">Testing</div>
             <h3>Comprehensive Testing</h3>
             <p>
               Test different chunking strategies, embeddings, vector stores, 
@@ -65,7 +50,7 @@ const Home = () => {
           </div>
           
           <div className="feature-card card">
-            <div className="feature-icon">📈</div>
+            <div className="feature-icon">Analytics</div>
             <h3>Performance Metrics</h3>
             <p>
               Detailed evaluation metrics including accuracy, precision, recall, 
@@ -74,7 +59,7 @@ const Home = () => {
           </div>
           
           <div className="feature-card card">
-            <div className="feature-icon">🏛️</div>
+            <div className="feature-icon">Rankings</div>
             <h3>Leaderboard Rankings</h3>
             <p>
               Compare your RAG configurations against others in the community 
@@ -88,7 +73,7 @@ const Home = () => {
         <h2 className="section-title">Benchmark Components</h2>
         <div className="grid grid-cols-2">
           <div className="component-card card">
-            <h3>📋 Document Chunking</h3>
+            <h3>Document Chunking</h3>
             <ul>
               <li>Fixed-size chunking</li>
               <li>Sentence-based splitting</li>
@@ -99,7 +84,7 @@ const Home = () => {
           </div>
 
           <div className="component-card card">
-            <h3>🔤 Text Embeddings</h3>
+            <h3>Text Embeddings</h3>
             <ul>
               <li>Pre-configured popular models</li>
               <li>Custom model upload support</li>
@@ -109,7 +94,7 @@ const Home = () => {
           </div>
 
           <div className="component-card card">
-            <h3>🗂️ Vector Stores</h3>
+            <h3>Vector Stores</h3>
             <ul>
               <li>FAISS (multiple index types)</li>
               <li>SQLite-Vec</li>
@@ -120,7 +105,7 @@ const Home = () => {
           </div>
 
           <div className="component-card card">
-            <h3>⚡ Rerankers</h3>
+            <h3>Rerankers</h3>
             <ul>
               <li>Cross-encoder rerankers</li>
               <li>Domain-specific models</li>

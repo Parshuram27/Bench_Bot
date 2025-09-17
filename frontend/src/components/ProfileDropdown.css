@@ -8,62 +8,35 @@
   border: none;
   cursor: pointer;
   padding: 0;
-  transition: all 0.3s ease;
-}
-
-.profile-button:hover {
-  transform: scale(1.05);
 }
 
 .profile-avatar {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  background: #cccccc;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: white;
-  font-weight: 600;
+  color: #000000;
+  font-weight: bold;
   font-size: 0.875rem;
-  border: 2px solid rgba(255, 255, 255, 0.3);
-  transition: all 0.3s ease;
-}
-
-.profile-button:hover .profile-avatar {
-  border-color: rgba(255, 255, 255, 0.6);
-  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.3);
+  border: 1px solid #000000;
 }
 
 .dropdown-menu {
   position: absolute;
   top: calc(100% + 10px);
   right: 0;
-  background: rgba(255, 255, 255, 0.98);
-  backdrop-filter: blur(20px);
-  border-radius: 1rem;
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15), 0 8px 16px rgba(59, 130, 246, 0.1);
-  border: 1px solid rgba(59, 130, 246, 0.1);
+  background: #ffffff;
+  border: 1px solid #cccccc;
   min-width: 280px;
   z-index: 1000;
-  animation: dropdownFadeIn 0.3s ease-out;
-  overflow: hidden;
-}
-
-@keyframes dropdownFadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(-10px) scale(0.95);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
 }
 
 .dropdown-header {
   padding: 1.5rem;
-  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+  background: #f5f5f5;
   display: flex;
   align-items: center;
   gap: 1rem;
@@ -73,15 +46,14 @@
   width: 50px;
   height: 50px;
   border-radius: 50%;
-  background: linear-gradient(135deg, #3b82f6 0%, #1e40af 100%);
+  background: #cccccc;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: white;
-  font-weight: 700;
+  color: #000000;
+  font-weight: bold;
   font-size: 1.125rem;
-  border: 3px solid white;
-  box-shadow: 0 4px 12px rgba(59, 130, 246, 0.2);
+  border: 1px solid #000000;
 }
 
 .user-details {
@@ -89,29 +61,29 @@
 }
 
 .user-name {
-  font-weight: 700;
-  color: #1e40af;
+  font-weight: bold;
+  color: #000000;
   font-size: 1rem;
   margin-bottom: 0.25rem;
 }
 
 .user-email {
   font-size: 0.875rem;
-  color: #64748b;
+  color: #666666;
   margin-bottom: 0.25rem;
 }
 
 .user-organization {
   font-size: 0.75rem;
-  color: #3b82f6;
-  font-weight: 600;
+  color: #000000;
+  font-weight: bold;
   text-transform: uppercase;
   letter-spacing: 0.5px;
 }
 
 .dropdown-divider {
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(59, 130, 246, 0.2), transparent);
+  background: #cccccc;
   margin: 0.5rem 0;
 }
 
@@ -128,17 +100,15 @@
   background: none;
   border: none;
   cursor: pointer;
-  transition: all 0.2s ease;
   font-size: 0.875rem;
-  font-weight: 500;
-  color: #374151;
+  font-weight: normal;
+  color: #000000;
   text-align: left;
 }
 
 .dropdown-item:hover {
-  background: rgba(59, 130, 246, 0.05);
-  color: #1e40af;
-  transform: translateX(4px);
+  background: #f5f5f5;
+  color: #000000;
 }
 
 .item-icon {
@@ -148,30 +118,21 @@
 }
 
 .logout-item {
-  color: #dc2626;
+  color: #000000;
   margin-top: 0.5rem;
 }
 
 .logout-item:hover {
-  background: rgba(239, 68, 68, 0.05);
-  color: #b91c1c;
+  background: #f5f5f5;
+  color: #000000;
 }
 
 .logout-item .item-icon {
-  color: #dc2626;
+  color: #000000;
 }
 
-/* Arrow indicator */
 .dropdown-menu::before {
-  content: '';
-  position: absolute;
-  top: -8px;
-  right: 20px;
-  width: 0;
-  height: 0;
-  border-left: 8px solid transparent;
-  border-right: 8px solid transparent;
-  border-bottom: 8px solid rgba(255, 255, 255, 0.98);
+  content: none;
 }
 
 @media (max-width: 768px) {
